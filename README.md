@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/airdiffusion-logo-dark-bg.svg">
-    <img src="docs/images/airdiffusion-logo-light-bg.svg" alt="AirDiffusion" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/airdiffusion-logo-dark-bg.png">
+    <img src="docs/images/airdiffusion-logo-light-bg.png" alt="AirDiffusion" width="360">
   </picture>
 </p>
 
