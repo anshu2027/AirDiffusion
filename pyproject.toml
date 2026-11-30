@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airdiffusion"
+version = "0.4.0"
+description = "Run full-precision diffusion models (Qwen-Image, FLUX, Z-Image, SD3.5 ...) locally on small GPUs and little RAM by streaming blocks from RAM/SSD"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["diffusion", "image generation", "qwen-image", "flux", "low vram", "offloading", "streaming", "local"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: GPU :: NVIDIA CUDA",
+    "Topic :: Multimedia :: Graphics",
+]
+# torch is deliberately NOT listed: the installer picks the right CUDA / ROCm / XPU / CPU build first,
+# so pip never replaces it with a different one.
+dependencies = ["numpy", "huggingface_hub>=0.23", "psutil", "pillow"]
+
+[project.optional-dependencies]
+models = ["diffusers>=0.41", "transformers>=5.17", "accelerate", "sentencepiece", "protobuf"]
+video = ["imageio", "imageio-ffmpeg"]
+test = ["pytest"]
+
+[project.scripts]
+airdiffusion = "airdiffusion.cli:main"
+
+[tool.setuptools]
+packages = ["airdiffusion"]
+
+[tool.setuptools.package-data]
+airdiffusion = ["webui.html"]

@@ -1,0 +1,22 @@
+# airdiffusion dependencies, for manual installs.
+#
+# 1. Install PyTorch FIRST, for your GPU: https://pytorch.org/get-started/locally/
+#    (install.bat / install.sh do this for you). It is not listed here on purpose, so pip never
+#    replaces a GPU build of PyTorch with a CPU-only one.
+# 2. Then:  pip install -r requirements.txt     (or: pip install ".[models]")
+#
+# Python 3.10 to 3.13; 3.12 recommended.
+
+numpy
+huggingface_hub>=0.23
+psutil
+pillow
+diffusers>=0.41
+transformers>=5.17
+accelerate
+sentencepiece
+protobuf
+
+# optional: saving videos from video models
+# imageio
+# imageio-ffmpeg
