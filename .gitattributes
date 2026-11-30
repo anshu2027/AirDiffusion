@@ -1,0 +1,7 @@
+# Windows batch files need CRLF line endings; shell scripts need LF
+*.bat text eol=crlf
+*.sh  text eol=lf
+*.py  text eol=lf
+*.md  text
+*.html text
+*.png binary
