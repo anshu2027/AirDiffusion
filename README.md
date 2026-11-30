@@ -1,4 +1,9 @@
-# airdiffusion
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/airdiffusion-logo-dark-bg.svg">
+    <img src="docs/images/airdiffusion-logo-light-bg.svg" alt="AirDiffusion" width="360">
+  </picture>
+</p>
 
 Run **full-precision** image models (Qwen-Image, FLUX, Z-Image, Stable Diffusion 3.5 and other
 diffusers models) on ordinary PCs with small GPUs and little RAM. **No GGUF, no quantization, no
